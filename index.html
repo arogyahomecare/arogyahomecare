@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arogya Home Care Nursing | Director Desk</title>
+    <!-- Premium Fonts Setup -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Strict Logo-Based Color Language Rules */
+        :root {
+            --maroon-primary: #6b1d2f; /* Deep Maroon from Logo Rim */
+            --teal-secondary: #005f56; /* Medical Trust Teal from Logo Base */
+            --mint-accent: #16a085; /* Bright Accent Mint */
+            --gold-cream: #fdfaf2; /* Soft Premium Off-White Context */
+            --text-dark: #1e293b; /* Slate Dark Grey for High Contrast Readability */
+            --bg-light: #f8fafc;
+            --whatsapp-green: #25d366; /* Official WhatsApp Branding Color */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Unique Typography Classes */
+        .brand-heading {
+            font-family: 'Cinzel', serif;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        /* Sticky Navigation Architecture */
+        .navbar {
+            background: #ffffff;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.04);
+            position: sticky;
+            top: 0;
+            z-index: 2000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--maroon-primary);
+        }
+        .logo-text h1 {
+            color: var(--maroon-primary);
+            font-size: 26px;
+            line-height: 1;
+        }
+        .logo-text p {
+            color: var(--teal-secondary);
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 2px;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 700;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: var(--maroon-primary);
+        }
+        .tab-btn {
+            background: var(--teal-secondary);
+            color: #fff !important;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 13px !important;
+        }
+        .tab-btn:hover {
+            background: var(--maroon-primary);
+        }
+
+        /* Hero Framework Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(107,29,47,0.95) 0%, rgba(0,95,86,0.92) 100%), url('https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: white;
+            padding: 100px 8% 80px 8%;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            opacity: 0.95;
+        }
+        .slogan-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+        .hero-trust-badge {
+            display: inline-block;
+            background: #ff9f00;
+            color: #1a040a;
+            font-weight: 800;
+            font-size: 13px;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        /* Promotional/Pricing Ribbon */
+        .pricing-ribbon {
+            background: var(--gold-cream);
+            border-y: 1px solid #e2e8f0;
+            padding: 12px 5%;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--maroon-primary);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+        }
+        .promo-tag {
+            background: var(--maroon-primary);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            margin-left: 8px;
+            text-transform: uppercase;
+        }
+
+        /* Broad Service Categories */
+        .care-categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 40px 8% 20px 8%;
+        }
+        .category-card {
+            background: white;
+            padding: 25px 20px;
+            border-radius: 12px;
+            text-align: center;
+            border-top: 4px solid var(--maroon-primary);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+        }
+        .category-card h3 {
+            color: var(--text-dark);
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        .category-card p {
+            font-size: 13.5px;
+            color: #64748b;
+        }
+
+        /* Core Values Ribbon from Logo */
+        .values-ribbon {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+            padding: 0 8%;
+            margin-top: -30px;
+            position: relative;
+            z-index: 10;
+        }
+        .value-pill {
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 50px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            font-weight: 700;
+            font-size: 13px;
+            color: var(--maroon-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Web Page Application Content Blocks */
+        .page-tab {
+            display: none;
+            padding: 60px 8%;
+        }
+        .page-tab.active {
+            display: block;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-header h2 {
+            font-size: 36px;
+            color: var(--maroon-primary);
+            margin-bottom: 10px;
+        }
+        .section-header p {
+            color: #64748b;
+            font-size: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Founder Professional Desk Layout */
+        .founder-desk {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        @media(max-width: 768px) { .founder-desk { grid-template-columns: 1fr; text-align: center;} }
+        .founder-avatar-box {
+            background: linear-gradient(135deg, var(--maroon-primary), var(--teal-secondary));
+            border-radius: 12px;
+            height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+        .founder-icon { font-size: 60px; margin-bottom: 15px; }
+
+        /* WhatsApp Direct Integration Button Elements */
+        .whatsapp-action-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--whatsapp-green);
+            color: white !important;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s, background-color 0.2s;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+        }
+        .whatsapp-action-btn:hover {
+            transform: translateY(-2px);
+            background-color: #20ba56;
+        }
+
+        /* Floating WhatsApp Action Trigger for Mobile Users */
+        .whatsapp-floating-icon {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--whatsapp-green);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            z-index: 3000;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+        .whatsapp-floating-icon:hover {
+            transform: scale(1.1);
+        }
+
+        /* Clinical Service Catalog Grid */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .catalog-item {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+            border-left: 4px solid var(--teal-secondary);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+        }
+        .catalog-item:hover { transform: translateY(-3px); }
+        .catalog-item h3 { color: var(--maroon-primary); margin-bottom: 10px; font-size: 18px; }
+        .catalog-item p { color: #475569; font-size: 14px; margin-bottom: 15px; }
+
+        /* Specialized Doctors Section */
+        .card-slider {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        .doc-card, .rent-card {
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+            border: 1px solid #e2e8f0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card-img-mock {
+            width: 100%;
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .img-label {
+            position: absolute;
+            bottom: 10px; left: 10px;
+            background: rgba(0,95,86,0.85);
+            color: #fff;
+            font-size: 11px;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .card-details { padding: 20px; flex-grow: 1; }
+        .card-details h4 { color: var(--maroon-primary); font-size: 16px; margin-bottom: 5px; }
+        .card-details p { color: #64748b; font-size: 13px; margin-bottom: 10px; }
+
+        /* Live Tracker Widget Dashboard */
+        .checker-box {
+            background: var(--gold-cream);
+            border: 2px dashed var(--maroon-primary);
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 800px;
+            margin: 40px auto 0 auto;
+        }
+        .checker-selectors {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        @media(max-width: 576px) { .checker-selectors { grid-template-columns: 1fr; } }
+        select {
+            width: 100%; padding: 12px; border-radius: 6px; border: 1px solid #cbd5e1; font-weight: 600;
+            background-color: white;
+        }
+        .live-status-alert {
+            background: #ffffff; padding: 15px; border-radius: 6px; display: flex;
+            justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+            margin-bottom: 25px;
+        }
+        .callback-form {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+        .callback-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--maroon-primary);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        /* E-Commerce Star Evaluator Framework */
+        .ecommerce-rating {
+            background: #ffffff; border-radius: 12px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+            display: grid; grid-template-columns: 1fr 2fr; gap: 40px; margin-top: 50px;
+        }
+        @media(max-width:768px) { .ecommerce-rating { grid-template-columns:1fr; } }
+        .rating-scorecard { text-align: center; border-right: 1px solid #e2e8f0; padding-right: 20px; }
+        @media(max-width:768px) { .rating-scorecard { border-right: none; padding-right:0; } }
+        .score-num { font-size: 55px; font-weight: 900; color: var(--maroon-primary); line-height: 1; }
+        .stars-gold { color: #ff9f00; font-size: 20px; margin: 8px 0; }
+        .bar-stack { display: flex; flex-direction: column; gap: 8px; }
+        .bar-line { display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 700; }
+        .bar-bg { flex-grow: 1; height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; }
+        .bar-fill { height: 100%; background: #ff9f00; }
+        
+        .review-feed { margin-top: 30px; display: flex; flex-direction: column; gap: 15px; }
+        .review-post { background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; }
+        .review-user { font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+        .v-badge { background: #f0fdf4; color: #16a34a; font-size: 11px; padding: 1px 6px; border-radius: 4px; }
+
+        /* Onboarding Document Upload Forms Portal */
+        .form-layout {
+            max-width: 750px; margin: 0 auto; background: #ffffff; padding: 40px;
+            border-radius: 12px; box-shadow: 0 4px 25px rgba(0,0,0,0.03); border-top: 6px solid var(--teal-secondary);
+        }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+        @media(max-width: 576px) { .form-row { grid-template-columns: 1fr; } }
+        .field-group { margin-bottom: 20px; }
+        .field-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 13.5px; }
+        input[type="text"], input[type="tel"], input[type="email"], textarea {
+            width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc;
+        }
+        input[type="file"] { background: #fff; padding: 10px; width: 100%; border: 1px dashed var(--teal-secondary); border-radius: 6px; }
+        .joining-stanza {
+            background: #fff7ed; border: 1px solid #ffedd5; padding: 15px; border-radius: 6px;
+            color: #c2410c; font-weight: 700; font-size: 13.5px; margin-bottom: 25px; text-align: center;
+        }
+        .action-submit {
+            background: var(--teal-secondary); color: white; border: none; padding: 15px;
+            width: 100%; font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px;
+            border-radius: 6px; cursor: pointer;
+        }
+        .action-submit:hover { background: var(--maroon-primary); }
+
+        /* Enterprise Footer Design */
+        .footer-system {
+            background-color: #1a040a;
+            color: #eddcd0;
+            padding: 60px 5% 25px 5%;
+            font-size: 14px;
+            border-top: 3px solid var(--maroon-primary);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            padding-bottom: 30px;
+            margin-bottom: 20px;
+        }
+        .footer-logo-title {
+            font-family: 'Cinzel', serif;
+            color: #ffffff;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+        .footer-slogan {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: var(--mint-accent);
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Quick Access WhatsApp Widget -->
+    <a href="https://wa.me/917044759469?text=Hello%20Arogya%20Home%20Care,%20I%20would%20like%20to%20enquire%20about%20your%20nursing%20services." 
+       target="_blank" class="whatsapp-floating-icon" title="Chat with the Founder on WhatsApp">
+       💬
+    </a>
+
+    <!-- Professional Corporate Header Setup -->
+    <header class="navbar">
+        <a href="#" class="logo-flex" onclick="switchTab('home')">
+            <img src="arogya-logo.jpg" alt="Arogya Logo Mark" class="logo-img">
+            <div class="logo-text">
+                <h1 class="brand-heading">Arogya</h1>
+                <p>Home Care Nursing</p>
+            </div>
+        </a>
+        <nav>
+            <ul class="nav-links">
+    <li><a href="#" onclick="switchTab('home')">Home Dashboard</a></li>
+    <li><a href="#" onclick="switchTab('careers')">Join As Nursing Staff</a></li>
+    <li><a href="#patient-feedback" class="tab-btn">Patient Feedback</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <!-- Master Hero Framework Section -->
+    <section class="hero">
+        <div class="hero-trust-badge">★ 4.9 Rating (142+ Verified Families)</div>
+        <h2 class="brand-heading">AROGYA HOME CARE NURSING</h2>
+        <p>Deploying advanced specialized medical infrastructure and background-verified nursing teams under the expert clinical direction of RN Ritam Chakraborty (Reg. 31509) across Bengaluru.</p>
+        <div>
+            <span class="slogan-badge">Expert care, at your doorstep</span>
+        </div>
+    </section>
+
+    <!-- Trust Promotion & Pricing Ribbon -->
+    <div class="pricing-ribbon">
+        📍 Hospital-Grade Clinical Care At Home — Nursing Visits From ₹499 <span class="promo-tag">Code: AROGYA10 for 10% Off</span>
+    </div>
+
+    <!-- Broad Structured Care Categories Overview -->
+    <section class="care-categories-grid">
+        <div class="category-card">
+            <h3>Post-Operative Care</h3>
+            <p>Surgical wound tracking, precise suture cleanses, and structured transition care plans directly from the hospital bench.</p>
+        </div>
+        <div class="category-card">
+            <h3>Oncology Support</h3>
+            <p>Specialized oncology care including sterile chemoport flushing and PICC line maintenance protocols.</p>
+        </div>
+        <div class="category-card">
+            <h3>Elderly & Chronic Care</h3>
+            <p>Long-term assistance for chronic conditions, metabolic checks, and continuous urinary catheter and foley care routines.</p>
+        </div>
+        <div class="category-card">
+            <h3>Critical ICU Care</h3>
+            <p>24-hour shift monitoring using high-vacuum medical suction pumps, NG tubes, and calibrated infrastructure deployments.</p>
+        </div>
+    </section>
+
+    <!-- Value Ribbon Extracted From Logo -->
+    <div class="values-ribbon" style="margin-top: 20px;">
+        <div class="value-pill">Mission</div>
+        <div class="value-pill">Vision</div>
+        <div class="value-pill">Compassion</div>
+        <div class="value-pill">Dignity</div>
+        <div class="value-pill">Reliability</div>
+    </div>
+
+    <!-- ==================== PAGE 1: HOME PAGE DASHBOARD ==================== -->
+    <main id="home-tab" class="page-tab active" style="padding-top: 40px;">
+        
+        <!-- Corporate Founder Desk Segment -->
+        <div class="founder-desk">
+            <div class="founder-avatar-box">
+                <div class="founder-icon">👨‍⚕️</div>
+                <h3 style="font-family:'Cinzel', serif; font-size:16px; font-weight:800; letter-spacing:0.5px; text-align:center;">RN RITAM CHAKRABORTY</h3>
+                <p style="font-size:11px; opacity:0.9; text-transform:uppercase; font-weight:700; margin-top:6px; letter-spacing:1px;">FOUNDER & DIRECTOR<br>REG. NO. 31509</p>
+            </div>
+            <div>
+                <h3 class="brand-heading" style="color:var(--maroon-primary); font-size:24px; margin-bottom:12px;">Clinical Leadership Desk</h3>
+                <p style="font-size:15px; color:#475569; margin-bottom:15px; line-height:1.7;">Welcome to Arogya Home Care Nursing. As a Registered Nurse (Reg. 31509), I have engineered our home care operations to bring rigorous hospital-grade standards directly to your bedside. We move past typical template-built commercial registries by establishing true, measurable clinical ownership over every assignment.</p>
+                <p style="font-size:14px; color:#64748b; font-weight:600; margin-bottom:20px;">Our Vision: To serve as India's premier home healthcare ecosystem, blending institutional oncology, critical care, and medical nursing guidelines with absolute transparency and compassion.</p>
+                
+                <!-- Direct WhatsApp Link to Founder Desk -->
+                <a href="https://wa.me/917044759469?text=Hello%20Nurse%20Director%20Ritam,%20I%20am%20seeking%20a%20clinical%20home%20consultation%20plan." 
+                   target="_blank" class="whatsapp-action-btn">
+                   💬 Chat Directly with Director on WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- Section: Live Real-Time Availability & Callback Tool -->
+        <div id="availability-engine" class="checker-box" style="margin-top: 60px;">
+            <h3 class="brand-heading" style="text-align:center; color:var(--maroon-primary); font-size:20px; margin-bottom:20px;">Schedule Care Deployment Tracker</h3>
+            
+            <div class="checker-selectors">
+                <div>
+                    <label style="font-size:12px; font-weight:700;">Select Desired Care/Doctor Setup</label>
+                    <select id="service_select" onchange="checkArogyaRoster()">
+                        <option value="icu">24H Critical ICU Nursing Squad</option>
+                        <option value="visit">Specialized Chemoport/PICC Dressing Visit</option>
+                        <option value="doc">On-Call Cardiologist Home Consultation</option>
+                        <option value="rent">ICU Hospital Bed Rental Deployment</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="font-size:12px; font-weight:700;">Select Bengaluru Operational Sector</label>
+                    <select id="sector_select" onchange="checkArogyaRoster()">
+                        <option value="south">South Bangalore (Jayanagar, JP Nagar, etc.)</option>
+                        <option value="east">East Bangalore (Indiranagar, HSR Layout, etc.)</option>
+                        <option value="north">North Bangalore (Hebbal, Yelahanka, etc.)</option>
+                        <option value="west">West Bangalore (Rajajinagar, Malleshwaram, etc.)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="live-status-alert">
+                <div>
+                    <span style="font-size:13px; font-weight:800; text-transform:uppercase; color:#64748b;">Roster Allocation Status</span>
+                    <p id="live_status_message" style="font-size:14px; font-weight:600; color:var(--text-dark); margin-top:3px;">Processing schedules...</p>
+                </div>
+                <span id="live_badge" style="background:#dcfce7; color:#166534; padding:5px 12px; border-radius:30px; font-size:11px; font-weight:800; text-transform:uppercase;">Confirmed</span>
+            </div>
+
+            <!-- Instant Contact Data Capture Core -->
+            <div class="callback-form">
+                <div class="callback-title">Request an Instant Call-Back</div>
+                <div class="form-row" style="margin-bottom:0;">
+                    <div class="field-group" style="margin-bottom:10px;">
+                        <input type="text" id="client_name" placeholder="Your Full Name" style="background: white;">
+                    </div>
+                    <div class="field-group" style="margin-bottom:10px;">
+                        <input type="tel" id="client_phone" placeholder="Your Phone / WhatsApp Number" style="background: white;">
+                    </div>
+                </div>
+            </div>
+
+            <button class="whatsapp-action-btn" style="width:100%;" onclick="sendRosterQuery()">Confirm Details & Book via WhatsApp</button>
+        </div>
+
+        <!-- Section: Clinical Procedures Catalog -->
+        <div style="margin-top: 80px;">
+            <div class="section-header">
+                <h2 class="brand-heading">Specialized Nursing Interventions</h2>
+                <p>Every clinical procedure is logged on custom tracking sheets and executed by verified field teams.</p>
+            </div>
+            <div class="catalog-grid">
+                <div class="catalog-item">
+                    <div>
+                        <h3>IV Fluid & Drug Infusions</h3>
+                        <p>Accurate deployment of scheduled intravenous medications under explicit prescription monitoring controls.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('IV Fluid & Drug Infusions')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>IM Injections</h3>
+                        <p>Sterile intramuscular medication administration with rigorous rotation mapping logs.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('IM Injections')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>NG Tube Interventions</h3>
+                        <p>Safe nasogastric tube re-insertions, placement verification audits, and strict enteral feed guidance.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('NG Tube Insertion/Care')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Catheter Care Operations</h3>
+                        <p>Comprehensive foley care management protocols to eliminate risk of urinary tract infections.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Catheter Care Operations')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Pressure Ulcer Dressings</h3>
+                        <p>Staged decubitus ulcer staging treatment using advanced moisture management grids.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Pressure Ulcer Dressing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Urinary Catheter Care</h3>
+                        <p>Specialized irrigation, bag maintenance, and sterile site cleaning routines.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Urinary Catheter Care & Dressing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Osteoporosis Wound Care</h3>
+                        <p>Minor and major structural bone-integrity surgical incision tracking and dressings.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Osteoporosis Minor/Major Dressing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Suture Visual Dressings</h3>
+                        <p>Post-operative staple and suture evaluations accompanied by precise line cleanses.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Suture Dressing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>PICC Line Dressings</h3>
+                        <p>Highly advanced central line maintenance involving sterile patency tracking and securement flushes.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('PICC Line Dressing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Chemoport Flushing</h3>
+                        <p>Specialized oncology port access incorporating heparin lock flushes to avoid lumen occlusion.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Chemoport Dressing & Flushing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>CVP Line Maintenance</h3>
+                        <p>Central venous pressure line dressing configurations backed by strict safety safeguards.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('CVP Line Dressing & Flushing')">Book via WhatsApp</button>
+                </div>
+                <div class="catalog-item">
+                    <div>
+                        <h3>Major & Minor Wound Care</h3>
+                        <p>Trauma wound monitoring, post-surgical flap treatments, and extensive laceration dressings.</p>
+                    </div>
+                    <button class="whatsapp-action-btn" onclick="bookViaWhatsApp('Minor/Major Wound Dressing')">Book via WhatsApp</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Specialized Medical Practitioners -->
+        <div style="margin-top: 80px;">
+            <div class="section-header">
+                <h2 class="brand-heading">Specialized Doctors On-Call</h2>
+                <p>Direct home evaluations and strategic teleconsultations coordinated seamlessly with your nursing team.</p>
+            </div>
+            <div class="card-slider">
+                <div class="doc-card">
+                    <div class="card-img-mock" style="background-image:url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=80')"><span class="img-label">Gastroenterology</span></div>
+                    <div class="card-details">
+                        <h4>Gastroenterologists</h4>
+                        <p>Post-abdominal surgery care setup and chronic GI tracking layout.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="bookDoctor('Gastroenterologist')">Consult Doctor</button>
+                    </div>
+                </div>
+                <div class="doc-card">
+                    <div class="card-img-mock" style="background-image:url('https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=400&q=80')"><span class="img-label">General Medicine</span></div>
+                    <div class="card-details">
+                        <h4>General Physicians</h4>
+                        <p>Comprehensive diagnostic tracking and chronic metabolic management.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="bookDoctor('General Physician')">Consult Doctor</button>
+                    </div>
+                </div>
+                <div class="doc-card">
+                    <div class="card-img-mock" style="background-image:url('https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&q=80')"><span class="img-label">Orthopedics</span></div>
+                    <div class="card-details">
+                        <h4>Orthopedic Surgeons</h4>
+                        <p>Post-fracture assessments and osteoporotic rehabilitation frameworks.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="bookDoctor('Orthopedic Specialist')">Consult Doctor</button>
+                    </div>
+                </div>
+                <div class="doc-card">
+                    <div class="card-img-mock" style="background-image:url('https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=400&q=80')"><span class="img-label">Cardiology</span></div>
+                    <div class="card-details">
+                        <h4>Cardiologists</h4>
+                        <p>Post-CABG recovery tracing, ECG audits, and heart failure monitoring.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="bookDoctor('Cardiologist')">Consult Doctor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!-- Section: Patient Feedback & Formspree Submission -->
+<div id="patient-feedback" style="margin-top: 80px; padding: 40px 20px; background-color: #f8fafc; border-radius: 12px; clear: both;"> 
+    <div style="text-align: center; margin-bottom: 40px;">
+        <h2 class="brand-heading" style="color: #6b1d2f; font-size: 2rem; margin-bottom: 10px;">Patient Feedback & Stories</h2>
+        <p style="color: #1e293b; max-width: 600px; margin: 0 auto;">Your trust is our priority. Share your recovery journey with us or read experiences from families we have proudly served.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 1200px; margin: 0 auto; align-items: start;">
+        
+        <!-- LEFT SIDE: Live Formspree Form -->
+        <div style="background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <h3 style="color: #005f56; margin-top: 0; margin-bottom: 20px;">Submit Your Feedback</h3>
+            <!-- Replace 'your_formspree_id' with your actual Formspree ID when ready -->
+            <form action="https://formspree.io/f/mojrjrp" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold; color: #1e293b;">Patient / Attender Name:</label>
+                    <input type="text" name="name" required style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold; color: #1e293b;">Email Address:</label>
+                    <input type="email" name="_replyto" required style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold; color: #1e293b;">Your Message / Review:</label>
+                    <textarea name="message" rows="4" required style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box; resize: vertical;"></textarea>
+                </div>
+                <button type="submit" style="background-color: #005f56; color: white; border: none; padding: 12px; font-weight: bold; border-radius: 6px; cursor: pointer; width: 100%;">
+                    Submit Secure Feedback
+                </button>
+            </form>
+        </div>
+
+        <!-- RIGHT SIDE: Displayed Patient Messages -->
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+            <h3 style="color: #005f56; margin-top: 0; margin-bottom: 10px;">Verified Patient Experiences</h3>
+            <div style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid #25d366; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                <p style="font-style: italic; color: #1e293b; margin-top: 0;">"The ICU setup and medical suction pump provided by Arogya were flawless. The nursing staff handled everything with absolute clinical expertise during a very critical recovery period."</p>
+                <strong>- Goutam C.</strong>
+            </div>
+            <div style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid #25d366; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                <p style="font-style: italic; color: #1e293b; margin-top: 0;">"Prompt delivery of the 10L oxygen concentrator late at night. Extremely professional team and highly reliable equipment. Highly recommended in Bengaluru!"</p>
+                <strong>- Patient Family Attender</strong>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+        <!-- Section: Medical Equipment Rental Services -->
+        <div style="margin-top: 80px;">
+            <div class="section-header">
+                <h2 class="brand-heading">Medical Equipment Rentals</h2>
+                <p>Hospital-grade diagnostic and support gear delivered directly to your doorstep.</p>
+            </div>
+            <div class="card-slider">
+                <div class="rent-card">
+                    <div class="card-img-mock" style="background-image:url('OIP.jpg'); background-size: contain; background-color: white; background-repeat: no-repeat; background-position: center;"><span class="img-label">Oxygen Infrastructure</span></div>
+                    <div class="card-details">
+                        <h4>Oxygen Concentrators</h4>
+                        <p>High-flow, calibrated 5L & 10L medical-grade arrays available for immediate dispatch.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="rentEquipment('Oxygen Concentrator')">Rent via WhatsApp</button>
+                    </div>
+                </div>
+                <div class="rent-card">
+                    <div class="card-img-mock" style="background-image:url('icuhospitalbed70.jpg'); background-size: contain; background-color: white; background-repeat: no-repeat; background-position: center;"><span class="img-label">Patient Support Bed</span></div>
+                    <div class="card-details">
+                        <h4>ICU Hospital Beds</h4>
+                        <p>Multi-functional mechanical and automatic fowler beds for critical posture adjustments.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="rentEquipment('ICU Hospital Bed')">Rent via WhatsApp</button>
+                    </div>
+                </div>
+                <div class="rent-card">
+                    <div class="card-img-mock" style="background-image:url('suction machine_.jpg'); background-size: contain; background-color: white; background-repeat: no-repeat; background-position: center;"><span class="img-label">Suction Devices</span></div>
+                    <div class="card-details">
+                        <h4>Medical Suction Pumps</h4>
+                        <p>High-vacuum portable suction machines optimized for clear tracheostomy maintenance.</p>
+                    </div>
+                    <div style="padding: 0 20px 20px 20px;">
+                        <button class="whatsapp-action-btn" style="width:100%;" onclick="rentEquipment('Medical Suction Pump')">Rent via WhatsApp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Reviews Panel -->
+        <div style="margin-top: 80px;">
+            <div class="section-header">
+                <h2 class="brand-heading">Verified Recovery Reviews</h2>
+                <p>Transparent evaluation indexes directly derived from our active patient databases.</p>
+            </div>
+            
+            <div class="ecommerce-rating">
+                <div class="rating-scorecard">
+                    <div class="score-num">4.9</div>
+                    <div class="stars-gold">★★★★★</div>
+                    <p style="font-size:13px; color:#64748b; font-weight:600;">142 Families Verified</p>
+                </div>
+                <div class="bar-stack">
+                    <div class="bar-line"><span>5 Star</span><div class="bar-bg"><div class="bar-fill" style="width:94%;"></div></div><span>94%</span></div>
+                    <div class="bar-line"><span>4 Star</span><div class="bar-bg"><div class="bar-fill" style="width:4%;"></div></div><span>4%</span></div>
+                    <div class="bar-line"><span>3 Star</span><div class="bar-bg"><div class="bar-fill" style="width:2%;"></div></div><span>2%</span></div>
+                    <div class="bar-line"><span>2 Star</span><div class="bar-bg"><div class="bar-fill" style="width:0%;"></div></div><span>0%</span></div>
+                    <div class="bar-line"><span>1 Star</span><div class="bar-bg"><div class="bar-fill" style="width:0%;"></div></div><span>0%</span></div>
+                </div>
+            </div>
+
+            <div class="review-feed">
+                <div class="review-post">
+                    <div class="review-user">Anand Vardhan <span class="v-badge">✓ Verified Relative</span></div>
+                    <div class="stars-gold" style="font-size:14px; margin:4px 0;">★★★★★</div>
+                    <p style="font-size:14px; color:#475569;">"Superb support for my uncle's chemoport flushing and PICC line dressings. The nurse arrived with a complete sterile setup kit. The founder's medical background as an RN guarantees a highly professional approach compared to regular agencies."</p>
+                </div>
+                <div class="review-post">
+                    <div class="review-user">Meenakshi Sundaram <span class="v-badge">✓ Verified Buyer</span></div>
+                    <div class="stars-gold" style="font-size:14px; margin:4px 0;">★★★★★</div>
+                    <p style="font-size:14px; color:#475569;">"Excellent tracking of NG tube insertion and urinary catheter care. Prompt, background-verified staff who understand hospital-level sterile techniques."</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ==================== PAGE 2: STAFF ONBOARDING RECRUITMENT PORTAL ==================== -->
+    <main id="careers-tab" class="page-tab">
+        <div class="section-header">
+            <h2 class="brand-heading">Clinical Staff Onboarding</h2>
+            <p>Register as an active healthcare professional on our verified patient care roster.</p>
+        </div>
+
+        <div class="form-layout">
+            <!-- Immediate Joining Banner Block -->
+            <div class="joining-stanza">
+                🚨 NOTICE: URGENT NEED FOR FRESHERS & EXPERIENCED NURSING MEMBERS FOR IMMEDIATE HOME CARE SHIFT PLACEMENTS ACROSS BENGALURU.
+            </div>
+
+            <!-- Formspree Endpoint Setup -->
+            <form action="https://formspree.io/f/mojbrjrp" method="POST" enctype="multipart/form-data">
+                <input type="hidden" name="_subject" value="URGENT: New Roster Application with Uploads">
+                
+                <div class="form-row">
+                    <div class="field-group">
+                        <label for="nurse_name">Full Professional Name</label>
+                        <input type="text" id="nurse_name" name="staff_name" placeholder="As per nursing registration" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="nurse_phone">WhatsApp Contact Number</label>
+                        <input type="tel" id="nurse_phone" name="staff_contact" placeholder="10-digit mobile number" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field-group">
+                        <label for="nurse_status">Current Professional Status</label>
+                        <select id="nurse_status" name="professional_status" required>
+                            <option value="Completed Passout">Fully Completed / Pass Out</option>
+                            <option value="Still Pursuing / Doing">Student / Still Pursuing Course</option>
+                        </select>
+                    </div>
+                    <div class="field-group">
+                        <label for="nurse_exp">Experience Tier</label>
+                        <select id="nurse_exp" name="experience_level" required>
+                            <option value="Fresher Member">Fresher Member (Immediate Practical Training)</option>
+                            <option value="Experienced Professional">Experienced Professional (1+ Years Hospital/Home Care)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Comprehensive Multi-Document Upload Options Matrix -->
+                <div style="background:#f1f5f9; padding:20px; border-radius:8px; margin-bottom:25px;">
+                    <h4 style="font-size:14px; color:var(--maroon-primary); margin-bottom:15px; font-weight:700;">Required Verification Documents (Attach Clear Scans)</h4>
+                    
+                    <div class="field-group">
+                        <label style="font-size:12px; color:#475569;">1. 10th Standard Marks Card / Matriculation Proof</label>
+                        <input type="file" name="document_10th_grade">
+                    </div>
+                    
+                    <div class="field-group" style="margin-top:15px;">
+                        <label style="font-size:12px; color:#475569;">2. Professional Nursing Certificate (GNM / B.Sc / Post-Basic Final Degree or Ongoing Semester Marks Sheet)</label>
+                        <input type="file" name="document_nursing_degree">
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="nurse_notes">Prior Rotations Summary / Registration Numbers</label>
+                    <textarea id="nurse_notes" name="clinical_background" rows="3" placeholder="List core unit experience (ICU, Oncology, Emergency Wards) or current nursing registry codes if available..."></textarea>
+                </div>
+
+                <button type="submit" class="action-submit">Submit Verification & Join Team</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Comprehensive Enterprise Corporate Footer System -->
+    <footer class="footer-system">
+        <div class="footer-grid">
+            <div>
+                <h3 class="footer-logo-title">Arogya</h3>
+                <span class="footer-slogan">Expert care, at your doorstep</span>
+                <p style="margin-top:15px; opacity:0.8; font-size:13.5px;">Founded and directed by RN Ritam Chakraborty (Reg. 31509). Operating under clinical safety documentation standards across Bengaluru.</p>
+            </div>
+            <div>
+                <h4 style="color:#ffffff; font-size:16px; margin-bottom:15px;">Operational Sectors</h4>
+                <p style="opacity:0.8; font-size:13px; line-height:1.8;">Comprehensive coverage encompassing South Bangalore (Jayanagar, JP Nagar, Electronic City), East Bangalore (Indiranagar, HSR Layout, Whitefield), North Bangalore (Hebbal, Yelahanka), and West Bangalore (Rajajinagar, Malleshwaram).</p>
+            </div>
+            <div>
+                <h4 style="color:#ffffff; font-size:16px; margin-bottom:15px;">Central Office Desk</h4>
+                <p style="opacity:0.8; line-height:1.8;">
+                    <strong>Direct Desk Hotline:</strong> +91 7044759469<br>
+                    <strong>Corporate Email:</strong> arogyahealth79@gmail.com<br>
+                    <strong>Director Desk:</strong> RN Ritam Chakraborty
+                </p>
+            </div>
+        </div>
+        <div style="text-align:center; font-size:11px; color:#a48e94; margin-top:20px;">
+            &copy; 2026 Arogya Home Care Nursing. Engineered for Absolute Patient Safety under Founder Directive. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Tab Allocation & Live Status JavaScript Matrix -->
+    <script>
+        function switchTab(tabId) {
+            document.getElementById('home-tab').classList.remove('active');
+            document.getElementById('careers-tab').classList.remove('active');
+            
+            if(tabId === 'home') {
+                document.getElementById('home-tab').classList.add('active');
+                window.scrollTo(0,0);
+            } else if(tabId === 'careers') {
+                document.getElementById('careers-tab').classList.add('active');
+                window.scrollTo(0,0);
+            }
+        }
+
+        function checkArogyaRoster() {
+            const service = document.getElementById('service_select').value;
+            const sector = document.getElementById('sector_select').value;
+            const msg = document.getElementById('live_status_message');
+            const badge = document.getElementById('live_badge');
+
+            let locationName = "selected region";
+            if(sector === "south") locationName = "South Bangalore (Jayanagar / JP Nagar hubs)";
+            if(sector === "east") locationName = "East Bangalore (HSR / Indiranagar tracks)";
+            if(sector === "north") locationName = "North Bangalore (Hebbal sectors)";
+            if(sector === "west") locationName = "West Bangalore (Malleshwaram / Rajajinagar loops)";
+
+            if(service === "icu") {
+                msg.innerText = `ICU nursing personnel are active for deployment in ${locationName}. Initial consultation setup scheduled within 60 mins.`;
+                badge.innerText = "Available";
+                badge.style.background = "#dcfce7"; badge.style.color = "#166534";
+            } else if(service === "visit") {
+                msg.innerText = `On-call procedural nurses for chemoport/PICC/wound dressings are active in ${locationName}. Quick deployment enabled.`;
+                badge.innerText = "Immediate";
+                badge.style.background = "#dcfce7"; badge.style.color = "#166534";
+            } else if(service === "doc") {
+                msg.innerText = `Specialist consultation appointments are open for home evaluations across ${locationName}. Booking open today.`;
+                badge.innerText = "Booking Open";
+                badge.style.background = "#e0f2fe"; badge.style.color = "#0369a1";
+            } else if(service === "rent") {
+                msg.innerText = `Calibrated equipment inventories (beds, concentrators) are fully stocked in ${locationName} logistics hubs.`;
+                badge.innerText = "Stock Live";
+                badge.style.background = "#fef3c7"; badge.style.color = "#9a3412";
+            }
+        }
+
+        function bookViaWhatsApp(procedureName) {
+            const baseUrl = "https://wa.me/917044759469";
+            const text = encodeURIComponent(`Hello Arogya Home Care. I want to book a home visit for the following service: ${procedureName}. Please check nurse availability.`);
+            window.open(`${baseUrl}?text=${text}`, '_blank');
+        }
+
+        function bookDoctor(specialization) {
+            const baseUrl = "https://wa.me/917044759469";
+            const text = encodeURIComponent(`Hello Director Ritam, I am looking to schedule a home consultation with an on-call Doctor specializing in: ${specialization}.`);
+            window.open(`${baseUrl}?text=${text}`, '_blank');
+        }
+
+        function rentEquipment(itemName) {
+            const baseUrl = "https://wa.me/917044759469";
+            const text = encodeURIComponent(`Hello, I want to check the rental availability and security terms for a medical item: ${itemName}.`);
+            window.open(`${baseUrl}?text=${text}`, '_blank');
+        }
+
+        function sendRosterQuery() {
+            const serviceText = document.getElementById('service_select').options[document.getElementById('service_select').selectedIndex].text;
+            const sectorText = document.getElementById('sector_select').options[document.getElementById('sector_select').selectedIndex].text;
+            const clientName = document.getElementById('client_name').value.trim();
+            const clientPhone = document.getElementById('client_phone').value.trim();
+            
+            let nameSnippet = clientName ? `Patient/Attender Name: ${clientName}\n` : "";
+            let phoneSnippet = clientPhone ? `Callback Contact: ${clientPhone}\n` : "";
+
+            const baseUrl = "https://wa.me/917044759469";
+            const text = encodeURIComponent(`URGENT DEPLOYMENT REQUEST:\n${nameSnippet}${phoneSnippet}Service Requirement: ${serviceText}\nLocation Area: ${sectorText}\nPlease dispatch the active nursing unit.`);
+            window.open(`${baseUrl}?text=${text}`, '_blank');
+        }
+
+        window.onload = function() {
+            checkArogyaRoster();
+        };
+    </script>
+</body>
+</html>
