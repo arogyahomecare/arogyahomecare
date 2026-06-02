@@ -1081,5 +1081,89 @@
             checkArogyaRoster();
         };
     </script>
-</body>
+
+<!-- ==========================================
+     DYNAMIC SECTIONS (CAREERS & FEEDBACK)
+     ========================================== -->
+
+<!-- Careers Section -->
+<section id="careers" class="tab-content" style="display: none; padding: 40px 20px; max-width: 800px; margin: 0 auto;">
+  <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+    <h2 style="color: #0056b3; margin-bottom: 10px;">Join As Nursing Staff</h2>
+    <p style="color: #555; margin-bottom: 25px;">Become a part of Arogya Home Care. We are looking for dedicated, compassionate Registered Nurses (RN) and care professionals to provide exceptional ICU, Emergency, and specialized medical home care.</p>
+    
+    <form action="https://formspree.io/f/xlgvqkkl" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+        <div>
+          <label style="display: block; margin-bottom: 5px; font-weight: bold;">Full Name</label>
+          <input type="text" name="name" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+        </div>
+        <div>
+          <label style="display: block; margin-bottom: 5px; font-weight: bold;">Phone Number</label>
+          <input type="tel" name="phone" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+        <div>
+          <label style="display: block; margin-bottom: 5px; font-weight: bold;">Email Address</label>
+          <input type="email" name="email" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+        </div>
+        <div>
+          <label style="display: block; margin-bottom: 5px; font-weight: bold;">Nursing Registration No.</label>
+          <input type="text" name="registration_number" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;" placeholder="e.g., 31509">
+        </div>
+      </div>
+
+      <div>
+        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Total Years of Experience</label>
+        <input type="text" name="experience" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;" placeholder="e.g., 2 Years in ICU/Oncology">
+      </div>
+
+      <div>
+        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Briefly describe your clinical background</label>
+        <textarea name="background" rows="4" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;" placeholder="Mention your experience in ICU, Emergency, Medical Oncology, etc..."></textarea>
+      </div>
+
+      <button type="submit" style="background: #0056b3; color: white; border: none; padding: 12px; font-size: 16px; border-radius: 6px; cursor: pointer; font-weight: bold; margin-top: 10px;">Submit Application</button>
+    </form>
+  </div>
+</section>
+
+<!-- Patient Feedback Section -->
+<section id="feedback" class="tab-content" style="display: none; padding: 40px 20px; max-width: 600px; margin: 0 auto;">
+  <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+    <h2 style="color: #0056b3; margin-bottom: 10px;">Patient Feedback & Review</h2>
+    <p style="color: #555; margin-bottom: 25px;">Your recovery and comfort are our highest priorities. Please let us know about your experience with our nursing staff and home care equipment services.</p>
+    
+    <form action="https://formspree.io/f/YOUR_FORMSPREE_ID_HERE" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <div>
+        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Patient or Attendant Name</label>
+        <input type="text" name="patient_name" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+      </div>
+
+      <div>
+        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Contact Number</label>
+        <input type="tel" name="patient_phone" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+      </div>
+
+      <div>
+        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Service Utilized</label>
+        <select name="service_type" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; background: white;">
+          <option value="home_nursing">Home Care Nursing Staff</option>
+          <option value="equipment_rental">Medical Equipment Rental</option>
+          <option value="both">Both Nursing & Equipment Services</option>
+        </select>
+      </div>
+
+      <div>
+        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Your Review / Suggestions</label>
+        <textarea name="review_message" rows="5" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;" placeholder="Share your experience with Arogya..."></textarea>
+      </div>
+
+      <button type="submit" style="background: #28a745; color: white; border: none; padding: 12px; font-size: 16px; border-radius: 6px; cursor: pointer; font-weight: bold; margin-top: 10px;">Submit Review</button>
+    </form>
+  </div>
+</section>
+</body> 
 </html>
